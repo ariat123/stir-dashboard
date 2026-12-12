@@ -1,9 +1,9 @@
 {
-  "refreshed_at": "2026-12-11T11:54:59.956382+00:00",
+  "refreshed_at": "2026-12-12T12:07:54.811738+00:00",
   "loaders": {
-    "strip": "ok (26 rows, 4134 bytes)",
-    "reference_rates": "ok (60 rows, 3315 bytes)",
-    "macro_series": "ok (77 rows, 5347 bytes)",
+    "strip": "ok (25 rows, 4112 bytes)",
+    "reference_rates": "ok (61 rows, 3341 bytes)",
+    "macro_series": "ok (77 rows, 5351 bytes)",
     "fomc_dates": "ok (8 dates, 130 bytes)",
     "econ_releases": "ok (115 entries, 6241 bytes)"
   }
