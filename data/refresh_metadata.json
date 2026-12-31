@@ -1,9 +1,9 @@
 {
-  "refreshed_at": "2026-12-30T03:14:45.822515+00:00",
+  "refreshed_at": "2026-12-31T03:24:25.561076+00:00",
   "loaders": {
-    "strip": "ok (26 rows, 4131 bytes)",
-    "reference_rates": "ok (59 rows, 3341 bytes)",
-    "macro_series": "ok (76 rows, 5330 bytes)",
+    "strip": "fail: yfinance returned no data for SR3",
+    "reference_rates": "ok (59 rows, 3349 bytes)",
+    "macro_series": "ok (76 rows, 5331 bytes)",
     "fomc_dates": "ok (8 dates, 130 bytes)",
     "econ_releases": "ok (120 entries, 6507 bytes)"
   }
